@@ -1,4 +1,4 @@
-import { BodyLong, Heading, Link as AkselLink, LinkPanel, List } from "@navikt/ds-react";
+import { BodyLong, Heading, Link as AkselLink, LinkPanel, List, Box } from "@navikt/ds-react";
 import React from "react";
 import Link from "next/link";
 
@@ -34,29 +34,37 @@ export default function EnklereASkriveGodeKvalifikasjoner() {
                 <Heading size="small" level="3" spacing>
                     For kvalifikasjoner
                 </Heading>
-                <List className="mb-6" aria-label="For kvalifikasjoner">
-                    <List.Item>
-                        Når du velger å{" "}
-                        <AkselLink as={Link} href="/superrask-soknad-bedrift">
-                            motta søknader med superrask søknad
-                        </AkselLink>
-                        , kan du få forslag på kvalifikasjoner basert på annonseteksten du har skrevet inn.
-                    </List.Item>
-                    <List.Item>Vi bruker kun teksten om stillingen for å foreslå kvalifikasjoner.</List.Item>
-                </List>
+                <div className="mb-6">
+                    <Box marginBlock="space-16" asChild>
+                        <List aria-label="For kvalifikasjoner">
+                            <List.Item>
+                                Når du velger å{" "}
+                                <AkselLink as={Link} href="/superrask-soknad-bedrift">
+                                    motta søknader med superrask søknad
+                                </AkselLink>
+                                , kan du få forslag på kvalifikasjoner basert på annonseteksten du har skrevet inn.
+                            </List.Item>
+                            <List.Item>Vi bruker kun teksten om stillingen for å foreslå kvalifikasjoner.</List.Item>
+                        </List>
+                    </Box>
+                </div>
                 <Heading size="small" level="3" spacing>
                     For overskrifter
                 </Heading>
-                <List className="mb-12" aria-label="For overskrifter">
-                    <List.Item>
-                        Du kan velge å få forslag til overskrift basert på yrke, geografi og annonseteksten du har
-                        skrevet inn.
-                    </List.Item>
-                    <List.Item>
-                        Forslagene kan brukes som de blir foreslått eller som inspirasjon hvis du vil lage en egen
-                        overskrift.
-                    </List.Item>
-                </List>
+                <div className="mb-12">
+                    <Box marginBlock="space-16" asChild>
+                        <List aria-label="For overskrifter">
+                            <List.Item>
+                                Du kan velge å få forslag til overskrift basert på yrke, geografi og annonseteksten du
+                                har skrevet inn.
+                            </List.Item>
+                            <List.Item>
+                                Forslagene kan brukes som de blir foreslått eller som inspirasjon hvis du vil lage en
+                                egen overskrift.
+                            </List.Item>
+                        </List>
+                    </Box>
+                </div>
                 <BodyLong spacing>Det er helt frivillig å ta i bruk disse tjenestene.</BodyLong>
                 <BodyLong spacing>
                     Din informasjon vil ikke brukes til å trene KI eller sendes videre til andre aktører. Tjenestene vil
@@ -72,8 +80,8 @@ export default function EnklereASkriveGodeKvalifikasjoner() {
                     fortsette å utforske nye måter å gjøre det enklere for både jobbsøkere og arbeidsgivere.
                 </BodyLong>
 
-                <LinkPanel className="arb-link-panel-primary" href="/stillingsregistrering/stillingsannonser">
-                    <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+                <LinkPanel className="site-link-panel-primary" href="/stillingsregistrering/stillingsannonser">
+                    <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                         Lag ny stillingsannonse
                     </LinkPanel.Title>
                 </LinkPanel>

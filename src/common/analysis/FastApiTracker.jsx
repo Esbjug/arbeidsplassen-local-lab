@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { CookieBannerUtils } from "@navikt/arbeidsplassen-react";
+import { getConsentValues, getUserActionTakenValue } from "@/src/common/consent.mjs";
 import { usePathname, useSearchParams } from "next/navigation";
 
 // Using API in pam-stillingsok, and this file can be deleted when moving this repo to pam-stillingsok
@@ -12,8 +12,8 @@ export default function FastApiTracker() {
     useEffect(() => {
         const trackPageView = async () => {
             try {
-                const userActionTaken = CookieBannerUtils.getUserActionTakenValue(document.cookie);
-                const { analyticsConsent } = CookieBannerUtils.getConsentValues(document.cookie);
+                const userActionTaken = getUserActionTakenValue();
+                const { analyticsConsent } = getConsentValues();
                 let eventName = "no-action";
                 if (userActionTaken) eventName = "not-accepted";
                 if (userActionTaken && analyticsConsent) eventName = "accepted";

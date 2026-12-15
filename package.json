@@ -4,6 +4,14 @@
     "private": true,
     "scripts": {
         "dev": "next dev",
+        "dev:mock": "MOCK_BACKEND=true NEXT_TELEMETRY_DISABLED=1 next dev --hostname 127.0.0.1",
+        "dev:full": "node prototype-tests/full-preview.mjs",
+        "setup:search": "node prototype-tests/setup-search.mjs",
+        "setup:search:sources": "node prototype-tests/setup-search-sources.mjs",
+        "test:mock": "node --test prototype-tests/mock.test.mjs prototype-tests/search-api.test.mjs",
+        "screens": "playwright test --config playwright.screens.config.ts",
+        "screens:boards": "node prototype-tests/reference-boards.mjs",
+        "screens:figma": "node prototype-tests/figma-export.mjs",
         "build": "next build",
         "start": "next start",
         "prettier:format": "npx prettier -w src",
@@ -17,12 +25,9 @@
         "pre-commit": "lint-staged"
     },
     "dependencies": {
-        "@navikt/aksel-icons": "^7.17.3",
-        "@navikt/arbeidsplassen-css": "^8.5.0",
-        "@navikt/arbeidsplassen-react": "^8.6.0",
-        "@navikt/arbeidsplassen-theme": "^6.1.0",
-        "@navikt/ds-css": "^7.18.0",
-        "@navikt/ds-react": "^7.18.0",
+        "@navikt/aksel-icons": "^8.24.0",
+        "@navikt/ds-css": "^8.24.0",
+        "@navikt/ds-react": "^8.24.0",
         "@navikt/oasis": "^3.6.0",
         "@sentry/nextjs": "^7.84.0",
         "i18next": "^23.7.7",
@@ -36,7 +41,7 @@
     },
     "devDependencies": {
         "@axe-core/react": "^4.9.1",
-        "@navikt/aksel-stylelint": "^7.17.3",
+        "@navikt/aksel-stylelint": "^8.24.0",
         "@playwright/test": "^1.48.2",
         "@types/node": "^22.9.0",
         "eslint": "^8.55.0",
@@ -55,8 +60,8 @@
         "p-limit": "^6.1.0",
         "postcss-value-parser": "^4.2.0",
         "prettier": "^2.8.8",
-        "stylelint": "^15.11.0",
-        "stylelint-config-recommended": "^12.0.0"
+        "stylelint": "^16.26.1",
+        "stylelint-config-recommended": "^17.0.0"
     },
     "lint-staged": {
         "./*/**/*.{js,jsx,ts,tsx,json,yml,yaml}": [

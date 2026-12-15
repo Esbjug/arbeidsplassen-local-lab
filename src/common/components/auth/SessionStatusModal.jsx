@@ -1,7 +1,9 @@
 import React, { useEffect, useState } from "react";
 import PropTypes from "prop-types";
 import { BodyLong, Button, Modal, HStack, VStack } from "@navikt/ds-react";
-import { FigureWithKey } from "@navikt/arbeidsplassen-react";
+import Image from "next/image";
+import figureWithKey from "@/public/images/illustrations/FigureWithKey.svg";
+import { mockEnabled, mockSessionUrl } from "@/src/mock/config.mjs";
 
 function SessionStatusModal({ markAsLoggedOut, setHasBeenLoggedIn, login, logout, timeoutLogout, hasBeenLoggedIn }) {
     const [isSessionExpiring, setIsSessionExpiring] = useState(null);
@@ -50,7 +52,7 @@ function SessionStatusModal({ markAsLoggedOut, setHasBeenLoggedIn, login, logout
     };
 
     const fetchSessionInfo = async (isCurrentlyLoggedIn) => {
-        const response = await fetch(`/oauth2/session`, { credentials: "include", referrer: "/" });
+        const response = await fetch(mockSessionUrl("session"), { credentials: "include", referrer: "/" });
         await handleSessionInfoResponse(
             response,
             isCurrentlyLoggedIn,
@@ -59,11 +61,16 @@ function SessionStatusModal({ markAsLoggedOut, setHasBeenLoggedIn, login, logout
     };
 
     const refreshToken = async (isCurrentlyLoggedIn) => {
-        const response = await fetch(`/oauth2/session/refresh`, {
+        const response = await fetch(mockEnabled ? mockSessionUrl("refresh") : "/oauth2/session/refresh", {
             method: "POST",
             credentials: "include",
             referrer: "/",
         });
+        if (mockEnabled && response.ok) {
+            const url = new URL(window.location.href);
+            url.searchParams.delete("mock");
+            window.history.replaceState(window.history.state, "", url);
+        }
         await handleSessionInfoResponse(response, isCurrentlyLoggedIn, "Det oppstod en feil ved refreshing av token");
     };
 
@@ -113,7 +120,7 @@ function SessionStatusModal({ markAsLoggedOut, setHasBeenLoggedIn, login, logout
             }}
         >
             <Modal.Body>
-                <VStack gap="6">
+                <VStack gap="space-24">
                     <BodyLong
                         className="login-required-message__text mb-8 session-modal-body"
                         role="timer"
@@ -122,7 +129,7 @@ function SessionStatusModal({ markAsLoggedOut, setHasBeenLoggedIn, login, logout
                         {message}
                     </BodyLong>
                     <HStack justify="center">
-                        <FigureWithKey />
+                        <Image src={figureWithKey} alt="" className="decorative-figure" />
                     </HStack>
                 </VStack>
             </Modal.Body>

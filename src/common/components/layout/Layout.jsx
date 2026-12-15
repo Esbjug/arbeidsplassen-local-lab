@@ -1,9 +1,13 @@
 /* eslint-disable react/prop-types */
-import { CookieBanner, Footer, Header, SkipLink } from "@navikt/arbeidsplassen-react";
-import { useContext, useRef } from "react";
+import { Link } from "@navikt/ds-react";
+import { useContext } from "react";
 import { AuthenticationContext, AuthenticationStatus } from "@/src/common/contexts/AuthenticationProvider";
 import CookieBannerContext from "@/src/common/contexts/CookieBannerContext";
 import { useRouter } from "next/router";
+import { mockEnabled } from "@/src/mock/config.mjs";
+import ConsentBanner from "./ConsentBanner";
+import SiteFooter from "./SiteFooter";
+import SiteHeader from "./SiteHeader";
 
 const COMPANY_PATHS = [
     "/arbeidsgivertjenester",
@@ -32,9 +36,8 @@ const COMPANY_PATHS = [
 
 export default function Layout({ children, variant }) {
     const { authenticationStatus, chooseRole, logout } = useContext(AuthenticationContext);
-    const { pathname } = useRouter();
-    const { closeCookieBanner, showCookieBanner, setShowCookieBanner } = useContext(CookieBannerContext);
-    const bannerRef = useRef(null);
+    const { pathname, query, isReady } = useRouter();
+    const { closeCookieBanner, showCookieBanner } = useContext(CookieBannerContext);
 
     let authStatus = "unknown";
     if (authenticationStatus === AuthenticationStatus.IS_AUTHENTICATED) {
@@ -43,30 +46,27 @@ export default function Layout({ children, variant }) {
         authStatus = "not-authenticated";
     }
 
-    const headerVariant = variant || COMPANY_PATHS.includes(pathname) ? "company" : "person";
+    let headerVariant = variant ?? (COMPANY_PATHS.includes(pathname) ? "company" : "person");
+    if (mockEnabled && isReady && (query.header === "person" || query.header === "company")) {
+        headerVariant = query.header;
+    }
     return (
-        <>
-            {showCookieBanner && (
-                <CookieBanner
-                    bannerRef={bannerRef}
-                    onClose={() => {
-                        closeCookieBanner();
-                        setShowCookieBanner(false);
-                    }}
-                />
-            )}
+        <div className="site-layout">
+            <Link href="#main-content" className="site-skip-link">
+                Hopp til hovedinnhold
+            </Link>
+            {showCookieBanner && <ConsentBanner onClose={closeCookieBanner} />}
 
-            <div className="arb-push-footer-down">
-                <SkipLink href="#main-content" />
-                <Header
-                    variant={headerVariant}
-                    onLogin={chooseRole}
-                    onLogout={logout}
-                    authenticationStatus={authStatus}
-                />
-                <main id="main-content">{children}</main>
-            </div>
-            <Footer />
-        </>
+            <SiteHeader
+                variant={headerVariant}
+                onLogin={chooseRole}
+                onLogout={logout}
+                authenticationStatus={authStatus}
+            />
+            <main id="main-content" tabIndex={-1}>
+                {children}
+            </main>
+            <SiteFooter />
+        </div>
     );
 }

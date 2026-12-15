@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import PropTypes from "prop-types";
 import { useRouter } from "next/router";
 import SessionStatusModal from "@/src/common/components/auth/SessionStatusModal";
+import { authUrl, mockEnabled, mockSessionUrl } from "@/src/mock/config.mjs";
 
 export const AuthenticationContext = React.createContext({});
 
@@ -19,15 +20,18 @@ function AuthenticationProvider({ children }) {
     const router = useRouter();
 
     const logout = () => {
-        window.location.href = `/oauth2/logout?redirect=/utlogget`;
+        window.location.href = mockEnabled ? authUrl("logout", "/old/utlogget") : "/oauth2/logout?redirect=/utlogget";
     };
 
     const timeoutLogout = () => {
-        window.location.href = `/oauth2/logout?redirect=${encodeURIComponent("/utlogget?timeout=true")}`;
+        window.location.href = authUrl("logout", mockEnabled ? "/old/utlogget?timeout=true" : "/utlogget?timeout=true");
     };
 
     const login = () => {
-        window.location.href = `/oauth2/login?redirect=${encodeURIComponent(window.location.href)}`;
+        window.location.href = authUrl(
+            "login",
+            mockEnabled ? `${window.location.pathname}${window.location.search}` : window.location.href,
+        );
     };
 
     const markAsLoggedOut = () => {
@@ -37,7 +41,7 @@ function AuthenticationProvider({ children }) {
     const fetchIsAuthenticated = () => {
         setAuthenticationStatus(AuthenticationStatus.IS_FETCHING);
 
-        fetch(`/old/api/isAuthenticated`, {
+        fetch(mockEnabled ? mockSessionUrl("status") : "/old/api/isAuthenticated", {
             credentials: "include",
             cache: "no-store",
         })

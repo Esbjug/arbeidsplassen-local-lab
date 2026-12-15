@@ -1,5 +1,4 @@
 .ukraine {
-    background-color: var(--a-surface-alt-3-moderate);
     text-align: start;
     padding: 1rem;
 }
@@ -23,7 +22,7 @@
     list-style-type: none;
     padding-left: 0;
     justify-content: center;
-    margin: 0;
+    margin: 0 0 var(--ax-space-24);
 }
 
 @media (min-width: 415px) {
@@ -58,7 +57,7 @@
     text-align: center;
 }
 
-.ukraine-page-main .arb-link-panel-grid {
+.ukraine-page-main .site-link-panel-grid {
     gap: 1rem;
 }
 
@@ -83,8 +82,8 @@
 }
 
 .ukraine-page .green-box {
-    background: var(--a-surface-alt-1-subtle);
-    box-shadow: 0 0 0 100vmax var(--a-surface-alt-1-subtle);
+    background: var(--ax-bg-accent-soft);
+    box-shadow: 0 0 0 100vmax var(--ax-bg-accent-soft);
     clip-path: inset(0 -100vmax);
     margin-bottom: 3rem;
 }
@@ -104,7 +103,7 @@
         flex-direction: row;
         flex-wrap: wrap;
     }
-    .article-link-panel-container > .arb-link-panel-tertiary {
+    .article-link-panel-container > .site-link-panel-tertiary {
         flex-grow: 1;
         width: 40%;
     }

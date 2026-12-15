@@ -1,0 +1,115 @@
+.container {
+    inline-size: min(100% - var(--ax-space-32), 78rem);
+    margin-inline: auto;
+}
+
+.hero {
+    padding-block: var(--ax-space-24);
+    background: var(--ap-surface-peach);
+}
+
+.form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: var(--ax-space-8);
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.result-bar {
+    padding-block: var(--ax-space-16);
+}
+
+.summary {
+    min-block-size: var(--ax-space-40);
+}
+
+.results-body {
+    padding-block: var(--ax-space-16) var(--ax-space-80);
+}
+
+.desktop-filters {
+    display: none;
+}
+
+.list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.reset {
+    align-self: flex-start;
+}
+
+.detail {
+    max-inline-size: 45rem;
+    padding-block: var(--ax-space-32) var(--ax-space-80);
+}
+
+.detail > a {
+    align-self: flex-start;
+}
+
+.facts {
+    padding: var(--ax-space-24);
+    background: var(--ap-surface-peach);
+    border-radius: var(--ax-radius-12);
+}
+
+.facts dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: var(--ax-space-16);
+    margin: var(--ax-space-16) 0 0;
+}
+
+.facts dd {
+    margin: 0;
+}
+
+@media (min-width: 64rem) {
+    .container {
+        inline-size: min(100% - var(--ax-space-64), 78rem);
+    }
+
+    .hero {
+        padding-block: var(--ax-space-40) var(--ax-space-48);
+    }
+
+    .columns {
+        grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+        gap: var(--ax-space-24);
+    }
+
+    .summary {
+        grid-column: 2;
+    }
+
+    .result-bar {
+        background: var(--ax-bg-neutral-soft);
+    }
+
+    .results-body {
+        padding-block-start: var(--ax-space-24);
+    }
+
+    .desktop-filters {
+        display: block;
+    }
+
+    .hero .mobile-trigger {
+        display: none;
+    }
+}
+
+@media (min-width: 80rem) {
+    .columns {
+        grid-template-columns: minmax(0, 25rem) minmax(0, 1fr);
+        gap: var(--ax-space-48);
+    }
+}

@@ -1,11 +1,12 @@
 import { BodyLong, Button, Heading, VStack } from "@navikt/ds-react";
-import { CelebratingFigure } from "@navikt/arbeidsplassen-react";
+import Image from "next/image";
+import celebratingFigure from "@/public/images/illustrations/CelebratingFigure.svg";
 
 export default function VerifisertEpost() {
     return (
         <article className="container-small mt-16 mb-16">
             <VStack align="center">
-                <CelebratingFigure className="mb-8" />
+                <Image src={celebratingFigure} alt="" className="decorative-figure mb-8" />
                 <Heading spacing size="large" level="1" className="text-center">
                     E-postadressen din er bekreftet
                 </Heading>

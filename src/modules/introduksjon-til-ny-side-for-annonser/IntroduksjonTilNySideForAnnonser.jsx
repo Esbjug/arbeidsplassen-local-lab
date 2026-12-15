@@ -22,81 +22,85 @@ export default function IntroduksjonTilNySideForAnnonser() {
             />
 
             <Box
-                background="surface-alt-1-subtle"
-                paddingBlock={{ xs: "6", md: "12" }}
-                paddingInline={{ xs: "8", md: "24" }}
+                background="meta-purple-soft"
+                paddingBlock={{ xs: "space-24", md: "space-48" }}
+                paddingInline={{ xs: "space-32", md: "space-96" }}
                 className="mb-12 max-width-800"
             >
-                <List size="medium" id="introduksjon-liste">
-                    <List.Item
-                        className="mb-8"
-                        icon={
-                            <Bleed marginBlock="0 4">
-                                <ListIconWithNumber number={1} />
-                            </Bleed>
-                        }
-                    >
-                        <Heading size="small" className="mb-1">
-                            Informasjon om annonsen
-                        </Heading>
-                        Her finner du relevant informasjon om annonsen, for eksempel når annonsen utløper eller hvilken
-                        dato den blir publisert.
-                    </List.Item>
-                    <List.Item
-                        className="mb-8"
-                        icon={
-                            <Bleed marginBlock="0 4">
-                                <ListIconWithNumber number={2} />
-                            </Bleed>
-                        }
-                    >
-                        <Heading size="small" className="mb-1">
-                            Gå til annonsen eller forhåndsvis
-                        </Heading>
-                        Gå til den publiserte annonsen eller til en forhåndsvisning, avhengig av status på annonsen. Du
-                        har tilgang til relevante funksjoner begge steder.
-                    </List.Item>
-                    <List.Item
-                        className="mb-8"
-                        icon={
-                            <Bleed marginBlock="0 4">
-                                <ListIconWithNumber number={3} />
-                            </Bleed>
-                        }
-                    >
-                        <Heading size="small" className="mb-1">
-                            Vis dine mottatte søknader
-                        </Heading>
-                        Dersom du har brukt superrask søknad, finner du alle søknader her.
-                    </List.Item>
-                    <List.Item
-                        className="mb-8"
-                        icon={
-                            <Bleed marginBlock="0 4">
-                                <ListIconWithNumber number={4} />
-                            </Bleed>
-                        }
-                    >
-                        <Heading size="small" className="mb-1">
-                            Administrer annonsen din
-                        </Heading>
-                        Ønsker du å endre, kopiere, avpublisere eller slette annonsen din, finner du nå alle funksjoner
-                        på ett sted.
-                    </List.Item>
-                    <List.Item
-                        icon={
-                            <Bleed marginBlock="0 4">
-                                <ListIconWithNumber number={5} />
-                            </Bleed>
-                        }
-                    >
-                        <Heading size="small" className="mb-1">
-                            Statuser for annonsen
-                        </Heading>
-                        Her finner du en tydelig visning av annonsens status, samt hvor mange superraske søknader som
-                        venter på svar.
-                    </List.Item>
-                </List>
+                <div id="introduksjon-liste">
+                    <Box marginBlock="space-16" asChild>
+                        <List size="medium">
+                            <List.Item
+                                className="mb-8"
+                                icon={
+                                    <Bleed marginBlock="space-0 space-16">
+                                        <ListIconWithNumber number={1} />
+                                    </Bleed>
+                                }
+                            >
+                                <Heading size="small" className="mb-1">
+                                    Informasjon om annonsen
+                                </Heading>
+                                Her finner du relevant informasjon om annonsen, for eksempel når annonsen utløper eller
+                                hvilken dato den blir publisert.
+                            </List.Item>
+                            <List.Item
+                                className="mb-8"
+                                icon={
+                                    <Bleed marginBlock="space-0 space-16">
+                                        <ListIconWithNumber number={2} />
+                                    </Bleed>
+                                }
+                            >
+                                <Heading size="small" className="mb-1">
+                                    Gå til annonsen eller forhåndsvis
+                                </Heading>
+                                Gå til den publiserte annonsen eller til en forhåndsvisning, avhengig av status på
+                                annonsen. Du har tilgang til relevante funksjoner begge steder.
+                            </List.Item>
+                            <List.Item
+                                className="mb-8"
+                                icon={
+                                    <Bleed marginBlock="space-0 space-16">
+                                        <ListIconWithNumber number={3} />
+                                    </Bleed>
+                                }
+                            >
+                                <Heading size="small" className="mb-1">
+                                    Vis dine mottatte søknader
+                                </Heading>
+                                Dersom du har brukt superrask søknad, finner du alle søknader her.
+                            </List.Item>
+                            <List.Item
+                                className="mb-8"
+                                icon={
+                                    <Bleed marginBlock="space-0 space-16">
+                                        <ListIconWithNumber number={4} />
+                                    </Bleed>
+                                }
+                            >
+                                <Heading size="small" className="mb-1">
+                                    Administrer annonsen din
+                                </Heading>
+                                Ønsker du å endre, kopiere, avpublisere eller slette annonsen din, finner du nå alle
+                                funksjoner på ett sted.
+                            </List.Item>
+                            <List.Item
+                                icon={
+                                    <Bleed marginBlock="space-0 space-16">
+                                        <ListIconWithNumber number={5} />
+                                    </Bleed>
+                                }
+                            >
+                                <Heading size="small" className="mb-1">
+                                    Statuser for annonsen
+                                </Heading>
+                                Her finner du en tydelig visning av annonsens status, samt hvor mange superraske
+                                søknader som venter på svar.
+                            </List.Item>
+                        </List>
+                    </Box>
+                </div>
             </Box>
             <HStack justify="center">
                 <Button

@@ -61,25 +61,25 @@ export default function ApplyingForJob() {
                         </Heading>
                         <div className="article-link-panel-container mb-12">
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="/slik-skriver-du-en-god-cv"
                                 hrefLang="no"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.1-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="/superrask-soknad-person"
                                 hrefLang="no"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.2-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
-                            <LinkPanel className="arb-link-panel-tertiary" href="/tips-til-jobbsoknaden" hrefLang="no">
-                                <LinkPanel.Title className="navds-heading--small">
+                            <LinkPanel className="site-link-panel-tertiary" href="/tips-til-jobbsoknaden" hrefLang="no">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.3-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -150,36 +150,36 @@ export default function ApplyingForJob() {
                         </Heading>
                         <div className="article-link-panel-container mb-12">
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://hkdir.no/en/foreign-education/lists-and-databases/regulated-professions"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("2-link-panels.1-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://hkdir.no/en/foreign-education/education-from-outside-of-norway/recognition-of-foreign-higher-education-bachelor-master-and-phd/automatic-recognition-a-quicker-alternative"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("2-link-panels.2-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://hkdir.no/en/foreign-education/education-from-outside-of-norway/recognition-of-foreign-higher-education-bachelor-master-and-phd/how-to-apply-foreign-higher-education"
                                 hrefLang="en"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("2-link-panels.3-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://hkdir.no/en/foreign-education/education-from-outside-of-norway/recognition-of-foreign-tertiary-vocational-education/how-to-apply-tertiary-vocational-education"
                                 hrefLang="en"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("2-link-panels.4-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -196,11 +196,11 @@ export default function ApplyingForJob() {
                         </Heading>
                         <div className="article-link-panel-container mb-12">
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://www.nav.no/finn-jobbene#registrer-cv-en-flere-steder"
                                 hrefLang="no"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("3-link-panel-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>

@@ -1,4 +1,4 @@
-import { BodyLong, Button, Heading, Stepper, VStack } from "@navikt/ds-react";
+import { BodyLong, Button, Heading, Process, VStack } from "@navikt/ds-react";
 
 export default function SlikFungererSuperraskSoknad() {
     return (
@@ -13,13 +13,11 @@ export default function SlikFungererSuperraskSoknad() {
                     </BodyLong>
                 </div>
 
-                <div className="stegindikator-container mb-12">
-                    <Stepper interactive={false} orientation="horizontal" activeStep="">
-                        <Stepper.Step>Opprett ny stillingsannonse</Stepper.Step>
-                        <Stepper.Step>Motta og vurder søknader fortløpende</Stepper.Step>
-                        <Stepper.Step>Ta kontakt med relevante jobbsøkere</Stepper.Step>
-                    </Stepper>
-                </div>
+                <Process className="mb-12">
+                    <Process.Event bullet={1} title="Opprett ny stillingsannonse" />
+                    <Process.Event bullet={2} title="Motta og vurder søknader fortløpende" />
+                    <Process.Event bullet={3} title="Ta kontakt med relevante jobbsøkere" />
+                </Process>
             </div>
 
             <div className="container-medium mb-24">

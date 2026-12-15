@@ -8,11 +8,11 @@ function ImageLinkPanelMedium({ href, image, alt, title, description, color = "p
             <div className="image-link-panel-img-medium">
                 <img src={image} alt={alt} />
             </div>
-            <LinkPanel as={NextLink} className={`arb-link-panel-${color} image-link-panel-link`} href={href}>
-                <LinkPanel.Title className="navds-link-panel__title navds-heading--small image-link-panel-content">
+            <LinkPanel as={NextLink} className={`site-link-panel-${color} image-link-panel-link`} href={href}>
+                <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small image-link-panel-content">
                     {title}
                 </LinkPanel.Title>
-                <LinkPanel.Description className="navds-link-panel__description navds-body-long pl-1_5 image-link-panel-content">
+                <LinkPanel.Description className="aksel-link-panel__description aksel-body-long panel-description-indent image-link-panel-content">
                     {description}
                 </LinkPanel.Description>
             </LinkPanel>

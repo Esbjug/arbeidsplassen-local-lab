@@ -1,6 +1,7 @@
 import { BodyLong, Heading } from "@navikt/ds-react";
 import { useRouter } from "next/router";
-import { WavingFigure } from "@navikt/arbeidsplassen-react";
+import Image from "next/image";
+import wavingFigure from "@/public/images/illustrations/WavingFigure.svg";
 
 export default function Utlogget() {
     const { query } = useRouter();
@@ -9,7 +10,7 @@ export default function Utlogget() {
 
     return (
         <div className="container-small mt-5 mb-24 text-center">
-            <WavingFigure className="mb-8" />
+            <Image src={wavingFigure} alt="" className="decorative-figure mb-8" />
             <Heading spacing size="large" level="1">
                 Du er nå logget ut
             </Heading>

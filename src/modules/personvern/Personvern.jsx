@@ -46,21 +46,21 @@ export default function Personvern() {
             <Heading className="mb-8" size="large" level="2">
                 Les mer om hvordan vi behandler dine personopplysninger
             </Heading>
-            <LinkPanel as={NextLink} href="/personvern-under-oppfolging" className="arb-link-panel-tertiary mb-4">
-                <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+            <LinkPanel as={NextLink} href="/personvern-under-oppfolging" className="site-link-panel-tertiary mb-4">
+                <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                     For deg som er under arbeidsrettet oppfølging fra Nav
                 </LinkPanel.Title>
-                <LinkPanel.Description className="navds-link-panel__description navds-body-long">
+                <LinkPanel.Description className="aksel-link-panel__description aksel-body-long">
                     Dersom du har registrert deg som arbeidssøker hos Nav, gjelder dette deg.
                 </LinkPanel.Description>
             </LinkPanel>
-            <LinkPanel as={NextLink} href="/personvern-ikke-under-oppfolging" className="arb-link-panel-tertiary mb-4">
-                <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+            <LinkPanel as={NextLink} href="/personvern-ikke-under-oppfolging" className="site-link-panel-tertiary mb-4">
+                <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                     For deg som ikke er under arbeidsrettet oppfølging fra Nav
                 </LinkPanel.Title>
             </LinkPanel>
-            <LinkPanel as={NextLink} href="/personvern-arbeidsgiver" className="arb-link-panel-tertiary">
-                <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+            <LinkPanel as={NextLink} href="/personvern-arbeidsgiver" className="site-link-panel-tertiary">
+                <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                     For deg som representerer en arbeidsgiver
                 </LinkPanel.Title>
             </LinkPanel>

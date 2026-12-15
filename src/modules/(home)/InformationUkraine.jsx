@@ -1,17 +1,14 @@
-import { BodyLong, Heading, Link as AkselLink, Panel } from "@navikt/ds-react";
+import { BodyLong, Heading, Link as AkselLink } from "@navikt/ds-react";
 import NextLink from "next/link";
 import UkrainianFlag from "@/src/modules/(home)/UkrainianFlag";
 
 export default function InformationUkraine() {
     return (
-        <Panel className="container-xlarge ukraine">
+        <div className="container-xlarge ukraine">
             <Heading spacing level="2" size="large" lang="uk">
                 Інформація про роботу в Норвегії для українських біженців
             </Heading>
-            <ul
-                className="ukraine-grid mb-6"
-                aria-label="Liste med lenker til informasjonssider for Ukrainske flyktninger"
-            >
+            <ul className="ukraine-grid" aria-label="Liste med lenker til informasjonssider for Ukrainske flyktninger">
                 <li>
                     <BodyLong lang="en">
                         <AkselLink as={NextLink} locale="en" href="/work-in-norway">
@@ -35,6 +32,6 @@ export default function InformationUkraine() {
                 </li>
             </ul>
             <UkrainianFlag className="ukraine-flag" ariaHidden="true" />
-        </Panel>
+        </div>
     );
 }
