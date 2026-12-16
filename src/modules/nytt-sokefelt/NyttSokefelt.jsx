@@ -1,4 +1,4 @@
-import { BodyLong, Heading, Link as AkselLink, LinkPanel, List } from "@navikt/ds-react";
+import { BodyLong, Heading, Link as AkselLink, LinkPanel, List, Box } from "@navikt/ds-react";
 import NextLink from "next/link";
 import React from "react";
 import ImageLinkPanelMedium from "@/src/common/components/ImageLinkPanelMedium";
@@ -28,29 +28,33 @@ export default function NyttSokefelt() {
                 <Heading size="small" level="2" spacing>
                     Måter å bruke det nye søket på:
                 </Heading>
-                <List aria-label="Måter å bruke det nye søket på:" className="mb-6">
-                    <List.Item>
-                        <strong>Utforskende søk</strong> – start bredt for å oppdage ulike muligheter
-                    </List.Item>
-                    <List.Item>
-                        <strong>Spisset søk</strong> – når du har en klar idé om hva slags jobb du vil ha
-                    </List.Item>
-                    <List.Item>
-                        <strong>Se på tvers av bransjer</strong> – søk på ferdigheter og interesser fremfor
-                        tradisjonelle stillingstitler
-                    </List.Item>
-                    <List.Item>
-                        <strong>Finn sesongarbeid</strong> – kombiner nøkkelord for sesongbaserte jobber
-                    </List.Item>
-                </List>
+                <div className="mb-6">
+                    <Box marginBlock="space-16" asChild>
+                        <List aria-label="Måter å bruke det nye søket på:">
+                            <List.Item>
+                                <strong>Utforskende søk</strong> – start bredt for å oppdage ulike muligheter
+                            </List.Item>
+                            <List.Item>
+                                <strong>Spisset søk</strong> – når du har en klar idé om hva slags jobb du vil ha
+                            </List.Item>
+                            <List.Item>
+                                <strong>Se på tvers av bransjer</strong> – søk på ferdigheter og interesser fremfor
+                                tradisjonelle stillingstitler
+                            </List.Item>
+                            <List.Item>
+                                <strong>Finn sesongarbeid</strong> – kombiner nøkkelord for sesongbaserte jobber
+                            </List.Item>
+                        </List>
+                    </Box>
+                </div>
 
                 <BodyLong>
                     <AkselLink as={NextLink} href="/slik-bruker-du-det-nye-soket" className="mb-12">
                         Les mer om hvordan du kan bruke søket for best resultat
                     </AkselLink>
                 </BodyLong>
-                <LinkPanel className="arb-link-panel-primary" href="/stillinger">
-                    <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+                <LinkPanel className="site-link-panel-primary" href="/stillinger">
+                    <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                         Prøv det nye søket
                     </LinkPanel.Title>
                 </LinkPanel>

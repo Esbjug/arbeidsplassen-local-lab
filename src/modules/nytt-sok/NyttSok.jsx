@@ -1,5 +1,5 @@
 import React from "react";
-import { Accordion, BodyLong, BodyShort, Heading, LinkPanel, List } from "@navikt/ds-react";
+import { Accordion, BodyLong, BodyShort, Heading, LinkPanel, List, Box } from "@navikt/ds-react";
 import FigureWithSearchBar from "@/src/common/components/FigureWithSearchBar";
 import VisualChip from "@/src/common/components/VisualChip";
 
@@ -34,20 +34,24 @@ export default function NyttSok() {
                         til din bakgrunn, og andre nøkkelord som du er interessert i.
                     </BodyLong>
                     <div className="mb-5">
-                        <List as="ul" className="inline-block-list" aria-label="Forslag til generelle søkeord">
-                            <List.Item className="visual-chip">
-                                <VisualChip text="undervisning" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="forskning" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="helseteknologi" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="Akershus" />
-                            </List.Item>
-                        </List>
+                        <div className="inline-block-list">
+                            <Box marginBlock="space-16" asChild>
+                                <List as="ul" aria-label="Forslag til generelle søkeord">
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="undervisning" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="forskning" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="helseteknologi" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="Akershus" />
+                                    </List.Item>
+                                </List>
+                            </Box>
+                        </div>
                     </div>
 
                     <BodyLong>
@@ -67,35 +71,39 @@ export default function NyttSok() {
                     </BodyLong>
 
                     <div className="mb-5">
-                        <List as="ul" className="inline-block-list" aria-label="Forslag til spesifikke søkeord">
-                            <List.Item className="visual-chip">
-                                <VisualChip text="faglærer" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="matematikklærer" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="realfag" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="naturfag" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="matematikk" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="videregående" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="Bergen" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="fast" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="heltid" />
-                            </List.Item>
-                        </List>
+                        <div className="inline-block-list">
+                            <Box marginBlock="space-16" asChild>
+                                <List as="ul" aria-label="Forslag til spesifikke søkeord">
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="faglærer" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="matematikklærer" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="realfag" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="naturfag" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="matematikk" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="videregående" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="Bergen" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="fast" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="heltid" />
+                                    </List.Item>
+                                </List>
+                            </Box>
+                        </div>
                     </div>
                     <BodyLong>Spissede søk er effektive når du har en klar idé om hva slags jobb du vil ha.</BodyLong>
                 </div>
@@ -109,23 +117,27 @@ export default function NyttSok() {
                     </BodyLong>
 
                     <div className="mb-5">
-                        <List as="ul" className="inline-block-list" aria-label="Forslag til søkeord med bransjer">
-                            <List.Item className="visual-chip">
-                                <VisualChip text="kundeservice" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="deltid" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="kveldsvakt" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="helg" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="må ha førerkort" />
-                            </List.Item>
-                        </List>
+                        <div className="inline-block-list">
+                            <Box marginBlock="space-16" asChild>
+                                <List as="ul" aria-label="Forslag til søkeord med bransjer">
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="kundeservice" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="deltid" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="kveldsvakt" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="helg" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="må ha førerkort" />
+                                    </List.Item>
+                                </List>
+                            </Box>
+                        </div>
                     </div>
 
                     <BodyLong>
@@ -143,29 +155,33 @@ export default function NyttSok() {
                     </BodyLong>
 
                     <div className="mb-5">
-                        <List as="ul" className="inline-block-list" aria-label="Forslag til søkeord med sesongarbeid">
-                            <List.Item className="visual-chip">
-                                <VisualChip text="julehjelp" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="student" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="butikk" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="deltid" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="sesong" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="trenger ikke førerkort" />
-                            </List.Item>
-                            <List.Item className="visual-chip">
-                                <VisualChip text="ingen krav til utdanning" />
-                            </List.Item>
-                        </List>
+                        <div className="inline-block-list">
+                            <Box marginBlock="space-16" asChild>
+                                <List as="ul" aria-label="Forslag til søkeord med sesongarbeid">
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="julehjelp" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="student" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="butikk" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="deltid" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="sesong" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="trenger ikke førerkort" />
+                                    </List.Item>
+                                    <List.Item className="visual-chip">
+                                        <VisualChip text="ingen krav til utdanning" />
+                                    </List.Item>
+                                </List>
+                            </Box>
+                        </div>
                     </div>
 
                     <BodyLong>
@@ -178,30 +194,35 @@ export default function NyttSok() {
                         Tips for effektive søk
                     </Heading>
 
-                    <List as="ul" className="mb-10" aria-label="Tips for effektive søk">
-                        <List.Item>
-                            Fritekstord som for eksempel “lager” eller “julehjelp” utvider ofte søket ditt ved å
-                            inkludere flere mulige treff, mens filtre og yrker begrenser søket til spesifikke kriterier.
-                            Eksperimenter med ulike kombinasjoner for å finne den rette balansen.
-                        </List.Item>
-                        <List.Item>
-                            Prøv lignende eller relaterte begreper for å fange opp flere relevante stillinger. For
-                            eksempel: lærer, pedagog, coach.
-                        </List.Item>
-                        <List.Item>
-                            Vær oppmerksom på generelle jobbtitler som “rådgiver”, “konsulent”, “koordinator” eller
-                            “prosjektleder”. Disse kan skjule mange spennende muligheter og kreve ulik kompetanse eller
-                            relevant erfaring. Inkluder slike titler i søket ditt for å oppdage et bredere spekter av
-                            stillinger.
-                        </List.Item>
-                        <List.Item>
-                            Vær åpen for uventede muligheter – din bakgrunn kan være verdifull i bransjer eller roller
-                            du ikke umiddelbart tenker på.
-                        </List.Item>
-                        <List.Item>
-                            Start gjerne bredt og snevre inn søket gradvis etter hvert som du utforsker mulighetene.
-                        </List.Item>
-                    </List>
+                    <div className="mb-10">
+                        <Box marginBlock="space-16" asChild>
+                            <List as="ul" aria-label="Tips for effektive søk">
+                                <List.Item>
+                                    Fritekstord som for eksempel “lager” eller “julehjelp” utvider ofte søket ditt ved å
+                                    inkludere flere mulige treff, mens filtre og yrker begrenser søket til spesifikke
+                                    kriterier. Eksperimenter med ulike kombinasjoner for å finne den rette balansen.
+                                </List.Item>
+                                <List.Item>
+                                    Prøv lignende eller relaterte begreper for å fange opp flere relevante stillinger.
+                                    For eksempel: lærer, pedagog, coach.
+                                </List.Item>
+                                <List.Item>
+                                    Vær oppmerksom på generelle jobbtitler som “rådgiver”, “konsulent”, “koordinator”
+                                    eller “prosjektleder”. Disse kan skjule mange spennende muligheter og kreve ulik
+                                    kompetanse eller relevant erfaring. Inkluder slike titler i søket ditt for å oppdage
+                                    et bredere spekter av stillinger.
+                                </List.Item>
+                                <List.Item>
+                                    Vær åpen for uventede muligheter – din bakgrunn kan være verdifull i bransjer eller
+                                    roller du ikke umiddelbart tenker på.
+                                </List.Item>
+                                <List.Item>
+                                    Start gjerne bredt og snevre inn søket gradvis etter hvert som du utforsker
+                                    mulighetene.
+                                </List.Item>
+                            </List>
+                        </Box>
+                    </div>
 
                     <Heading size="medium" level="3" className="mb-5">
                         Lagre søkene dine
@@ -209,19 +230,27 @@ export default function NyttSok() {
                     <BodyLong className="mb-5">
                         Fikk du laget et perfekt søk? Ikke mist det! Med lagrede søk kan du:
                     </BodyLong>
-                    <List as="ul" className="mb-8" aria-label="Ting du kan gjøre med et lagret søk">
-                        <List.Item>Raskt gå tilbake til tidligere søk.</List.Item>
-                        <List.Item>Få e-postvarsler om nye jobber som matcher søket ditt.</List.Item>
-                    </List>
+                    <div className="mb-8">
+                        <Box marginBlock="space-16" asChild>
+                            <List as="ul" aria-label="Ting du kan gjøre med et lagret søk">
+                                <List.Item>Raskt gå tilbake til tidligere søk.</List.Item>
+                                <List.Item>Få e-postvarsler om nye jobber som matcher søket ditt.</List.Item>
+                            </List>
+                        </Box>
+                    </div>
 
                     <Heading size="small" level="4" className="mb-5">
                         Slik gjør du det
                     </Heading>
-                    <List as="ol" className="mb-5" aria-label="Slik lagrer du søkene dine">
-                        <List.Item>Utfør et søk med fritekst og filtre.</List.Item>
-                        <List.Item>Klikk på "Lagre søk" under søkefeltet.</List.Item>
-                        <List.Item>Gi søket et navn og velg om du vil ha e-postvarsler.</List.Item>
-                    </List>
+                    <div className="mb-5">
+                        <Box marginBlock="space-16" asChild>
+                            <List as="ol" aria-label="Slik lagrer du søkene dine">
+                                <List.Item>Utfør et søk med fritekst og filtre.</List.Item>
+                                <List.Item>Klikk på "Lagre søk" under søkefeltet.</List.Item>
+                                <List.Item>Gi søket et navn og velg om du vil ha e-postvarsler.</List.Item>
+                            </List>
+                        </Box>
+                    </div>
                     <BodyLong>
                         <strong>Tips:</strong> Du kan lagre flere søk for ulike jobbtyper eller steder du er interessert
                         i.
@@ -232,24 +261,30 @@ export default function NyttSok() {
                         Tilgjengelige filter
                     </Heading>
                     <BodyLong className="mb-5">Vi har lansert fire nye filtre:</BodyLong>
-                    <List as="ul" className="mb-5" aria-label="Nye søkefiltre">
-                        <List.Item>reisevei</List.Item>
-                        <List.Item>utdanningsnivå</List.Item>
-                        <List.Item>erfaring</List.Item>
-                        <List.Item>førerkort</List.Item>
-                    </List>
+                    <div className="mb-5">
+                        <Box marginBlock="space-16" asChild>
+                            <List as="ul" aria-label="Nye søkefiltre">
+                                <List.Item>reisevei</List.Item>
+                                <List.Item>utdanningsnivå</List.Item>
+                                <List.Item>erfaring</List.Item>
+                                <List.Item>førerkort</List.Item>
+                            </List>
+                        </Box>
+                    </div>
                     <BodyLong className="mb-5">Les mer om våre fitre:</BodyLong>
 
-                    <Accordion headingSize="medium" className="filter-explanation-accordion">
+                    <Accordion className="filter-explanation-accordion">
                         <Accordion.Item>
                             <Accordion.Header>Publisert</Accordion.Header>
                             <Accordion.Content>
                                 <BodyLong className="mb-5">Filtrer basert på når annonsen ble lagt ut.</BodyLong>
-                                <List as="ul" aria-label="Nye filtre med publiseringsdato">
-                                    <List.Item>nye i dag</List.Item>
-                                    <List.Item>nye siste 3 døgn</List.Item>
-                                    <List.Item>nye siste uka</List.Item>
-                                </List>
+                                <Box marginBlock="space-16" asChild>
+                                    <List as="ul" aria-label="Nye filtre med publiseringsdato">
+                                        <List.Item>nye i dag</List.Item>
+                                        <List.Item>nye siste 3 døgn</List.Item>
+                                        <List.Item>nye siste uka</List.Item>
+                                    </List>
+                                </Box>
                             </Accordion.Content>
                         </Accordion.Item>
 
@@ -292,24 +327,32 @@ export default function NyttSok() {
                                     <strong className="size-1-25">Utdanningsnivå</strong>
                                 </BodyShort>
                                 <BodyLong className="mb-5">Finn jobber som passer ditt utdanningsnivå.</BodyLong>
-                                <List as="ul" className="mb-8" aria-label="Filtre basert på utdanningsnivå">
-                                    <List.Item>ingen krav til utdanning</List.Item>
-                                    <List.Item>videregående skole</List.Item>
-                                    <List.Item>fag- eller svennebrev</List.Item>
-                                    <List.Item>fagskole eller tilsvarende</List.Item>
-                                    <List.Item>bachelor eller tilsvarende</List.Item>
-                                    <List.Item>master eller tilsvarende</List.Item>
-                                    <List.Item>forskningsgrad</List.Item>
-                                </List>
+                                <div className="mb-8">
+                                    <Box marginBlock="space-16" asChild>
+                                        <List as="ul" aria-label="Filtre basert på utdanningsnivå">
+                                            <List.Item>ingen krav til utdanning</List.Item>
+                                            <List.Item>videregående skole</List.Item>
+                                            <List.Item>fag- eller svennebrev</List.Item>
+                                            <List.Item>fagskole eller tilsvarende</List.Item>
+                                            <List.Item>bachelor eller tilsvarende</List.Item>
+                                            <List.Item>master eller tilsvarende</List.Item>
+                                            <List.Item>forskningsgrad</List.Item>
+                                        </List>
+                                    </Box>
+                                </div>
                                 <BodyShort className="mb-5">
                                     <strong className="size-1-25">Erfaring</strong>
                                 </BodyShort>
                                 <BodyLong className="mb-5">Filtrer jobber ut ifra hvor mye erfaring du har.</BodyLong>
-                                <List as="ul" className="mb-8" aria-label="Filtre basert på erfaring">
-                                    <List.Item>ingen krav til arbeidserfaring</List.Item>
-                                    <List.Item>noe arbeidserfaring (1-3 år)</List.Item>
-                                    <List.Item>mye arbeidserfaring (4+ år)</List.Item>
-                                </List>
+                                <div className="mb-8">
+                                    <Box marginBlock="space-16" asChild>
+                                        <List as="ul" aria-label="Filtre basert på erfaring">
+                                            <List.Item>ingen krav til arbeidserfaring</List.Item>
+                                            <List.Item>noe arbeidserfaring (1-3 år)</List.Item>
+                                            <List.Item>mye arbeidserfaring (4+ år)</List.Item>
+                                        </List>
+                                    </Box>
+                                </div>
                                 <BodyShort className="mb-5">
                                     <strong className="size-1-25">Førerkort</strong>
                                 </BodyShort>
@@ -324,12 +367,14 @@ export default function NyttSok() {
                             <Accordion.Content>
                                 <BodyLong className="mb-5">Finn jobber som passer for språkene du kan.</BodyLong>
 
-                                <List as="ul" aria-label="Filtre basert på arbeidsspråk">
-                                    <List.Item>norsk</List.Item>
-                                    <List.Item>engelsk</List.Item>
-                                    <List.Item>skandinavisk</List.Item>
-                                    <List.Item>samisk</List.Item>
-                                </List>
+                                <Box marginBlock="space-16" asChild>
+                                    <List as="ul" aria-label="Filtre basert på arbeidsspråk">
+                                        <List.Item>norsk</List.Item>
+                                        <List.Item>engelsk</List.Item>
+                                        <List.Item>skandinavisk</List.Item>
+                                        <List.Item>samisk</List.Item>
+                                    </List>
+                                </Box>
                             </Accordion.Content>
                         </Accordion.Item>
 
@@ -346,17 +391,19 @@ export default function NyttSok() {
                                 <BodyLong className="mb-5">
                                     Filtrer basert på hvilken type ansettelse du ser etter.
                                 </BodyLong>
-                                <List as="ul" aria-label="Filtre basert på ansettelsesform">
-                                    <List.Item>engasjement</List.Item>
-                                    <List.Item>fast</List.Item>
-                                    <List.Item>feriejobb</List.Item>
-                                    <List.Item>lærling</List.Item>
-                                    <List.Item>prosjekt</List.Item>
-                                    <List.Item>selvstendig næringsdrivende</List.Item>
-                                    <List.Item>sesong</List.Item>
-                                    <List.Item>vikariat</List.Item>
-                                    <List.Item>åremål</List.Item>
-                                </List>
+                                <Box marginBlock="space-16" asChild>
+                                    <List as="ul" aria-label="Filtre basert på ansettelsesform">
+                                        <List.Item>engasjement</List.Item>
+                                        <List.Item>fast</List.Item>
+                                        <List.Item>feriejobb</List.Item>
+                                        <List.Item>lærling</List.Item>
+                                        <List.Item>prosjekt</List.Item>
+                                        <List.Item>selvstendig næringsdrivende</List.Item>
+                                        <List.Item>sesong</List.Item>
+                                        <List.Item>vikariat</List.Item>
+                                        <List.Item>åremål</List.Item>
+                                    </List>
+                                </Box>
                             </Accordion.Content>
                         </Accordion.Item>
 
@@ -364,13 +411,15 @@ export default function NyttSok() {
                             <Accordion.Header>Hjemmekontor</Accordion.Header>
                             <Accordion.Content>
                                 <BodyLong className="mb-5">Finn jobber som passer din ønskede arbeidsform.</BodyLong>
-                                <List as="ul" aria-label="Filtre basert på arbeidsform">
-                                    <List.Item>
-                                        hybridkontor - en kombinasjon av å være på kontoret og jobbe hjemmefra
-                                    </List.Item>
-                                    <List.Item>kun hjemmekontor</List.Item>
-                                    <List.Item>hjemmekontor ikke mulig</List.Item>
-                                </List>
+                                <Box marginBlock="space-16" asChild>
+                                    <List as="ul" aria-label="Filtre basert på arbeidsform">
+                                        <List.Item>
+                                            hybridkontor - en kombinasjon av å være på kontoret og jobbe hjemmefra
+                                        </List.Item>
+                                        <List.Item>kun hjemmekontor</List.Item>
+                                        <List.Item>hjemmekontor ikke mulig</List.Item>
+                                    </List>
+                                </Box>
                             </Accordion.Content>
                         </Accordion.Item>
                     </Accordion>
@@ -381,8 +430,8 @@ export default function NyttSok() {
                     </BodyLong>
                 </div>
 
-                <LinkPanel className="arb-link-panel-primary" href="/stillinger">
-                    <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+                <LinkPanel className="site-link-panel-primary" href="/stillinger">
+                    <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                         Søk etter din neste jobb
                     </LinkPanel.Title>
                 </LinkPanel>

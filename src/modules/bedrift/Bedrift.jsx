@@ -1,11 +1,12 @@
 import { BodyLong, Button, Heading, HStack, LinkPanel, Show } from "@navikt/ds-react";
-import { FiguresGivingHighFive } from "@navikt/arbeidsplassen-react";
+import Image from "next/image";
+import figuresGivingHighFive from "@/public/images/illustrations/FiguresGivingHighFive.svg";
 import ImageLinkPanelSmall from "@/src/common/components/ImageLinkPanelSmall";
 
 export default function Bedrift() {
     return (
         <div className="container-large mt-5 mb-24">
-            <HStack gap="4" align="center">
+            <HStack gap="space-16" align="center">
                 <div className="flex-3">
                     <Heading size="xlarge" level="1" spacing className="jumbo-h1">
                         Enkel jobbutlysning, kostnadsfritt
@@ -22,23 +23,23 @@ export default function Bedrift() {
                 </div>
 
                 <Show above="lg">
-                    <FiguresGivingHighFive />
+                    <Image src={figuresGivingHighFive} alt="" className="decorative-figure" />
                 </Show>
             </HStack>
 
-            <div className="arb-link-panel-grid mb-12">
-                <LinkPanel className="arb-link-panel-tertiary" href="/stillingsregistrering/stillingsannonser">
-                    <LinkPanel.Title className="navds-heading--small">Lag ny stillingsannonse</LinkPanel.Title>
-                    <LinkPanel.Description className="navds-link-panel__description navds-body-long">
+            <div className="site-link-panel-grid mb-12">
+                <LinkPanel className="site-link-panel-tertiary" href="/stillingsregistrering/stillingsannonser">
+                    <LinkPanel.Title className="aksel-heading--small">Lag ny stillingsannonse</LinkPanel.Title>
+                    <LinkPanel.Description className="aksel-link-panel__description aksel-body-long">
                         Gjør deg synlig i et av Norges største stillingssøk.
                     </LinkPanel.Description>
                 </LinkPanel>
 
-                <LinkPanel className="arb-link-panel-primary" href="/rekruttere-flyktninger">
-                    <LinkPanel.Title className="navds-heading--small">
+                <LinkPanel className="site-link-panel-primary" href="/rekruttere-flyktninger">
+                    <LinkPanel.Title className="aksel-heading--small">
                         Ønsker du å rekruttere flyktninger?
                     </LinkPanel.Title>
-                    <LinkPanel.Description className="navds-link-panel__description navds-body-long">
+                    <LinkPanel.Description className="aksel-link-panel__description aksel-body-long">
                         Les våre anbefalinger for å nå ut til relevante kandidater.
                     </LinkPanel.Description>
                 </LinkPanel>

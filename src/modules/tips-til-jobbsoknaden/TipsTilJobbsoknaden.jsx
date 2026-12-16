@@ -1,6 +1,7 @@
 import { BodyLong, Heading, LinkPanel } from "@navikt/ds-react";
 import React from "react";
 import ImageLinkPanelMedium from "@/src/common/components/ImageLinkPanelMedium";
+import { mockEnabled } from "@/src/mock/config.mjs";
 
 export default function TipsTilJobbsoknaden() {
     return (
@@ -93,13 +94,17 @@ export default function TipsTilJobbsoknaden() {
                 </ul>
 
                 <div className="mb-12">
-                    <iframe
-                        title="Video om Jobbsøknad"
-                        src="https://video.qbrick.com/play2/embed/qbrick-player?accountId=763558&mediaId=e020fd8e-da07-4465-95d9-c361c164d881&configId=qbrick-player&pageStyling=adaptive&autoplay=false&repeat=false&sharing=true&download=false&volume"
-                        allow="fullscreen"
-                        className="video"
-                        aria-label="Video om jobbsøknad"
-                    />
+                    {mockEnabled ? (
+                        <BodyLong>Videoen vises ikke i den lokale prototypen.</BodyLong>
+                    ) : (
+                        <iframe
+                            title="Video om Jobbsøknad"
+                            src="https://video.qbrick.com/play2/embed/qbrick-player?accountId=763558&mediaId=e020fd8e-da07-4465-95d9-c361c164d881&configId=qbrick-player&pageStyling=adaptive&autoplay=false&repeat=false&sharing=true&download=false&volume"
+                            allow="fullscreen"
+                            className="video"
+                            aria-label="Video om jobbsøknad"
+                        />
+                    )}
                 </div>
 
                 <Heading size="large" level="2" spacing>
@@ -123,8 +128,8 @@ export default function TipsTilJobbsoknaden() {
 
                 <BodyLong className="mb-12">Lykke til med jobbsøkingen.</BodyLong>
 
-                <LinkPanel className="arb-link-panel-primary" href="/cv">
-                    <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+                <LinkPanel className="site-link-panel-primary" href="/cv">
+                    <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                         Opprett en CV
                     </LinkPanel.Title>
                 </LinkPanel>

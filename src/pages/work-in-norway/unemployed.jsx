@@ -64,20 +64,20 @@ export default function Unemployed() {
                         </Heading>
                         <div className="article-link-panel-container mb-12">
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="/stillinger?workLanguage=Engelsk&v=2"
                                 hrefLang="no"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.1-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://www.nav.no/en/home/benefits-and-services/information-about-nav-s-services-and-benefits#chapter-1"
                                 hrefLang="en"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.2-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -104,17 +104,17 @@ export default function Unemployed() {
                             {t("h3-news-articles", { ns: "work-in-norway" })}
                         </Heading>
                         <div className="article-link-panel-container mb-12">
-                            <LinkPanel className="arb-link-panel-tertiary" href={t("2-link-panels.1-link")}>
-                                <LinkPanel.Title className="navds-heading--small">
+                            <LinkPanel className="site-link-panel-tertiary" href={t("2-link-panels.1-link")}>
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("2-link-panels.1-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
                             <LinkPanel
-                                className="text arb-link-panel-tertiary"
+                                className="text site-link-panel-tertiary"
                                 href="https://www.nav.no/en/home/benefits-and-services/information-about-nav-s-services-and-benefits"
                                 hrefLang="en"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("2-link-panels.2-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>

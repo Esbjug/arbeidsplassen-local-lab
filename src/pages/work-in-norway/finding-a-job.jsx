@@ -41,18 +41,18 @@ export default function FindingAJob() {
                             {t("h3-news-articles", { ns: "work-in-norway" })}
                         </Heading>
                         <div className="article-link-panel-container mb-12">
-                            <LinkPanel className="arb-link-panel-tertiary" href={t("1-link-panels.1-link")}>
-                                <LinkPanel.Title className="navds-heading--small">
+                            <LinkPanel className="site-link-panel-tertiary" href={t("1-link-panels.1-link")}>
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.1-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
-                            <LinkPanel className="arb-link-panel-tertiary" href={t("1-link-panels.2-link")}>
-                                <LinkPanel.Title className="navds-heading--small">
+                            <LinkPanel className="site-link-panel-tertiary" href={t("1-link-panels.2-link")}>
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.2-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
-                            <LinkPanel className="arb-link-panel-tertiary" href={t("1-link-panels.3-link")}>
-                                <LinkPanel.Title className="navds-heading--small">
+                            <LinkPanel className="site-link-panel-tertiary" href={t("1-link-panels.3-link")}>
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.3-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -78,11 +78,11 @@ export default function FindingAJob() {
                         </Heading>
                         <div className="article-link-panel-container mb-12">
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="/stillinger?workLanguage=Engelsk&v=2"
                                 hrefLang="no"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("2-link-panels.1-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -130,20 +130,20 @@ export default function FindingAJob() {
                         </Heading>
                         <div className="article-link-panel-container mb-12">
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://www.nav.no/sok-nav-kontor/en"
                                 hrefLang="en"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("3-link-panels.1-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://www.nav.no/soker-jobb"
                                 hrefLang="no"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("3-link-panels.2-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -177,8 +177,8 @@ export default function FindingAJob() {
                             {t("h3-news-articles", { ns: "work-in-norway" })}
                         </Heading>
                         <div className="article-link-panel-container mb-12">
-                            <LinkPanel className="arb-link-panel-tertiary" href={t("4-link-panel.link")}>
-                                <LinkPanel.Title className="navds-heading--small">
+                            <LinkPanel className="site-link-panel-tertiary" href={t("4-link-panel.link")}>
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("4-link-panel.title")}
                                 </LinkPanel.Title>
                             </LinkPanel>

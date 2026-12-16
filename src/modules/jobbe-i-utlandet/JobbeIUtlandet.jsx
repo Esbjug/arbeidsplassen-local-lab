@@ -42,8 +42,8 @@ export default function JobbeIUtlandet() {
                     Sveits.
                 </BodyLong>
 
-                <LinkPanel className="arb-link-panel-primary" href="https://eures.europa.eu/index_no">
-                    <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+                <LinkPanel className="site-link-panel-primary" href="https://eures.europa.eu/index_no">
+                    <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                         Gå til EURES-portalen
                     </LinkPanel.Title>
                 </LinkPanel>

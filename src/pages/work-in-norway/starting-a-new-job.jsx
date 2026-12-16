@@ -57,29 +57,29 @@ export default function StartingANewJob() {
                         </Heading>
                         <div className="article-link-panel-container mb-12">
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://www.finansportalen.no/bank/dagligbank/"
                                 hrefLang="no"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.1-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://www.skatteetaten.no/en/person/foreign/are-you-intending-to-work-in-norway/tax-deduction-cards"
                                 hrefLang="en"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.2-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://www.arbeidstilsynet.no/en/working-conditions/contract-of-employment/"
                                 hrefLang="en"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("1-link-panels.3-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -116,8 +116,8 @@ export default function StartingANewJob() {
                             {t("h3-news-articles", { ns: "work-in-norway" })}
                         </Heading>
                         <div className="article-link-panel-container mb-12">
-                            <LinkPanel className="arb-link-panel-tertiary" href={t("2-link-panel.link")}>
-                                <LinkPanel.Title className="navds-heading--small">
+                            <LinkPanel className="site-link-panel-tertiary" href={t("2-link-panel.link")}>
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("2-link-panel.title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -132,11 +132,11 @@ export default function StartingANewJob() {
                         </Heading>
                         <div className="article-link-panel-container mb-12">
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://www.nav.no/en/home/benefits-and-services/Sickness-benefit-for-employees"
                                 hrefLang="en"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("3-link-panel-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -162,11 +162,11 @@ export default function StartingANewJob() {
                         </Heading>
                         <div className="article-link-panel-container mb-12">
                             <LinkPanel
-                                className="arb-link-panel-tertiary"
+                                className="site-link-panel-tertiary"
                                 href="https://www.altinn.no/en/start-and-run-business/planning-starting/before-start-up/startup-tutorial-for-sole-proprietorships/"
                                 hrefLang="en"
                             >
-                                <LinkPanel.Title className="navds-heading--small">
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("4-link-panel-title")}
                                 </LinkPanel.Title>
                             </LinkPanel>
@@ -179,8 +179,8 @@ export default function StartingANewJob() {
                             {t("h3-news-articles", { ns: "work-in-norway" })}
                         </Heading>
                         <div className="article-link-panel-container mb-12">
-                            <LinkPanel className="arb-link-panel-tertiary" href={t("5-link-panel.link")}>
-                                <LinkPanel.Title className="navds-heading--small">
+                            <LinkPanel className="site-link-panel-tertiary" href={t("5-link-panel.link")}>
+                                <LinkPanel.Title className="aksel-heading--small">
                                     {t("5-link-panel.title")}
                                 </LinkPanel.Title>
                             </LinkPanel>

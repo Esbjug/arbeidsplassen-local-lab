@@ -1,5 +1,8 @@
 import { Bleed, BodyLong, Box, Button, Heading, HStack, Show } from "@navikt/ds-react";
-import { FiguresSideBySide } from "@navikt/arbeidsplassen-react";
+import Image from "next/image";
+import NextLink from "next/link";
+import { mockEnabled } from "@/src/mock/config.mjs";
+import figuresSideBySide from "@/public/images/illustrations/FiguresSideBySide.svg";
 import InformationUkraine from "@/src/modules/(home)/InformationUkraine";
 import SommerjobbPanel from "@/src/modules/(home)/SommerjobbPanel";
 import { MagnifyingGlassIcon, ParasolBeachIcon } from "@navikt/aksel-icons";
@@ -7,7 +10,7 @@ import { MagnifyingGlassIcon, ParasolBeachIcon } from "@navikt/aksel-icons";
 export default function Home() {
     return (
         <div className="container-large mt-5 mb-24">
-            <HStack gap="20" align="center">
+            <HStack gap="space-80" align="center" className="home-hero">
                 <div className="flex-3">
                     <Heading size="xlarge" level="1" spacing className="jumbo-h1">
                         Alle ledige jobber, <br />
@@ -17,10 +20,10 @@ export default function Home() {
                         Lete etter jobb skal være enkelt. Fra deltid til direktør, finn jobben som passer for deg.
                     </BodyLong>
 
-                    <HStack gap="4" className="mb-16">
+                    <HStack gap="space-16" className="mb-16">
                         <Button
                             variant="primary"
-                            as="a"
+                            as={mockEnabled ? NextLink : "a"}
                             href="/stillinger"
                             role="link"
                             icon={<MagnifyingGlassIcon aria-hidden="true" />}
@@ -29,7 +32,7 @@ export default function Home() {
                         </Button>
                         <Button
                             variant="secondary"
-                            as="a"
+                            as={mockEnabled ? NextLink : "a"}
                             href="/sommerjobb"
                             role="link"
                             icon={<ParasolBeachIcon aria-hidden="true" />}
@@ -40,7 +43,7 @@ export default function Home() {
                 </div>
 
                 <Show above="lg">
-                    <FiguresSideBySide />
+                    <Image src={figuresSideBySide} alt="" className="decorative-figure" />
                 </Show>
             </HStack>
 
@@ -50,7 +53,7 @@ export default function Home() {
 
             <div className="mb-12">
                 <Bleed marginInline="full" className="overflow-x-hidden">
-                    <Box background="surface-alt-3-moderate" padding={{ xs: "6", md: "4" }}>
+                    <Box className="home-ukraine-surface" padding={{ xs: "space-24", md: "space-16" }}>
                         <InformationUkraine />
                     </Box>
                 </Bleed>

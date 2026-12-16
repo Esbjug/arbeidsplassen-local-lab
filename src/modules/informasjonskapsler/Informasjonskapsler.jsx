@@ -3,10 +3,10 @@ import PropTypes from "prop-types";
 import { Box, BodyLong, Heading, Link as AkselLink, List, Button, HGrid } from "@navikt/ds-react";
 import NextLink from "next/link";
 import CookieBannerContext from "@/src/common/contexts/CookieBannerContext";
-import { CookieBannerUtils } from "@navikt/arbeidsplassen-react";
+import { getConsentValues, getUserActionTakenValue } from "@/src/common/consent.mjs";
 
 function Informasjonskapsler({ consentValues, userActionTaken }) {
-    const { showCookieBanner, openCookieBanner } = useContext(CookieBannerContext);
+    const { showCookieBanner, openCookieBanner, mockConsent } = useContext(CookieBannerContext);
     const openCookieBannerButtonRef = useRef(null);
     const [useAriaLive, setUseAriaLive] = useState(false);
     const [localConsentValues, setLocalConsentValues] = useState(consentValues);
@@ -18,11 +18,14 @@ function Informasjonskapsler({ consentValues, userActionTaken }) {
     };
 
     useEffect(() => {
-        if (!showCookieBanner) {
-            setLocalConsentValues(CookieBannerUtils.getConsentValues());
-            setLocalUserActionTaken(CookieBannerUtils.getUserActionTakenValue());
+        if (mockConsent !== undefined) {
+            setLocalConsentValues({ analyticsConsent: mockConsent === "accepted" });
+            setLocalUserActionTaken(mockConsent !== "banner");
+        } else if (!showCookieBanner) {
+            setLocalConsentValues(getConsentValues());
+            setLocalUserActionTaken(getUserActionTakenValue());
         }
-    }, [showCookieBanner]);
+    }, [showCookieBanner, mockConsent]);
 
     return (
         <article className="container-small">
@@ -37,9 +40,9 @@ function Informasjonskapsler({ consentValues, userActionTaken }) {
                     </BodyLong>
                 </div>
 
-                <Box borderRadius="medium" className="mb-12" padding="4" background="surface-alt-2-subtle">
+                <Box borderRadius="4" className="mb-12" padding="space-16" background="meta-lime-soft">
                     <HGrid
-                        gap="4"
+                        gap="space-16"
                         align="center"
                         columns={{
                             xs: "1",
@@ -105,11 +108,13 @@ function Informasjonskapsler({ consentValues, userActionTaken }) {
                         Noen informasjonskapsler er nødvendige for at arbeidsplassen.no skal fungere best mulig for deg.
                         De:
                     </BodyLong>
-                    <List aria-label="Hva gjør nødvendige informasjonskapsler">
-                        <List.Item>sikrer at nettsiden fungerer teknisk</List.Item>
-                        <List.Item>beskytter sikkerheten din</List.Item>
-                        <List.Item>husker valgene dine, så du slipper å starte på nytt hver gang</List.Item>
-                    </List>
+                    <Box marginBlock="space-16" asChild>
+                        <List aria-label="Hva gjør nødvendige informasjonskapsler">
+                            <List.Item>sikrer at nettsiden fungerer teknisk</List.Item>
+                            <List.Item>beskytter sikkerheten din</List.Item>
+                            <List.Item>husker valgene dine, så du slipper å starte på nytt hver gang</List.Item>
+                        </List>
+                    </Box>
                     <BodyLong spacing>
                         Under finner du hvilke informasjonskapsler som er nødvendige og hva de gjør. De merket med
                         stjerne (*) inkluderer flere som begynner med samme navn.
@@ -205,10 +210,8 @@ function Informasjonskapsler({ consentValues, userActionTaken }) {
 
 Informasjonskapsler.propTypes = {
     consentValues: PropTypes.shape({
-        consent: PropTypes.shape({
-            analytics: PropTypes.bool,
-            surveys: PropTypes.bool,
-        }),
+        analyticsConsent: PropTypes.bool,
+        surveysConsent: PropTypes.bool,
     }),
     userActionTaken: PropTypes.bool,
 };

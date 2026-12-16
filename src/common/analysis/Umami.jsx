@@ -3,7 +3,7 @@
 import { useContext, useEffect, useState } from "react";
 import Script from "next/script";
 import CookieBannerContext from "@/src/common/contexts/CookieBannerContext";
-import { CookieBannerUtils } from "@navikt/arbeidsplassen-react";
+import { getConsentValues } from "@/src/common/consent.mjs";
 
 export default function Umami() {
     const [isDev, setIsDev] = useState(false);
@@ -23,14 +23,14 @@ export default function Umami() {
             setWebsiteId("c2f0a46d-a5b4-4370-8b80-b9b9fcd39f96");
             setUmamiDomain("arbeidsplassen.nav.no");
         }
-        const consentValues = CookieBannerUtils.getConsentValues();
+        const consentValues = getConsentValues();
         setIsAnalyticsEnabled(consentValues.analyticsConsent);
     }, []);
 
     useEffect(() => {
         // Check consent values when cookiebanner is hidden
         if (!showCookieBanner) {
-            const consentValues = CookieBannerUtils.getConsentValues();
+            const consentValues = getConsentValues();
             setIsAnalyticsEnabled(consentValues.analyticsConsent);
         }
     }, [showCookieBanner]);

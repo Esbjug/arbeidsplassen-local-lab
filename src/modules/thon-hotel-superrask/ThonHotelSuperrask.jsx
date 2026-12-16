@@ -107,8 +107,8 @@ export default function ThonHotelSuperrask() {
                     kontakt med søkere. Det fungerte veldig bra for oss, avslutter hun.
                 </BodyLong>
 
-                <LinkPanel className="arb-link-panel-primary" href="/stillingsregistrering/stillingsannonser">
-                    <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+                <LinkPanel className="site-link-panel-primary" href="/stillingsregistrering/stillingsannonser">
+                    <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                         Lag ny stillingsannonse
                     </LinkPanel.Title>
                 </LinkPanel>

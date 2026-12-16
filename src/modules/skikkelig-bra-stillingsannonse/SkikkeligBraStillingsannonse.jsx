@@ -135,8 +135,8 @@ export default function SkikkeligBraStillingsannonse() {
                     Krever jobben mye reising, eller har spesielle arbeidstider, så husk å oppgi det.
                 </BodyLong>
 
-                <LinkPanel className="arb-link-panel-primary" href="/stillingsregistrering/stillingsannonser">
-                    <LinkPanel.Title className="navds-link-panel__title navds-heading--small">
+                <LinkPanel className="site-link-panel-primary" href="/stillingsregistrering/stillingsannonser">
+                    <LinkPanel.Title className="aksel-link-panel__title aksel-heading--small">
                         Lag ny stillingsannonse
                     </LinkPanel.Title>
                 </LinkPanel>

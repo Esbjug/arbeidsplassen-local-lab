@@ -77,34 +77,34 @@ export default function WorkInNorway() {
                     </Chips>
                 </VStack>
 
-                <div className="arb-link-panel-grid mb-16">
+                <div className="site-link-panel-grid mb-16">
                     <LinkPanel
-                        className="arb-link-panel-secondary"
+                        className="site-link-panel-secondary"
                         href={`/${selectedLanguage}/work-in-norway/finding-a-job`}
                     >
-                        <LinkPanel.Title className="navds-heading--small">{t("finding-a-job-title")}</LinkPanel.Title>
+                        <LinkPanel.Title className="aksel-heading--small">{t("finding-a-job-title")}</LinkPanel.Title>
                     </LinkPanel>
                     <LinkPanel
-                        className="arb-link-panel-secondary"
+                        className="site-link-panel-secondary"
                         href={`/${selectedLanguage}/work-in-norway/applying-for-job`}
                     >
-                        <LinkPanel.Title className="navds-heading--small">
+                        <LinkPanel.Title className="aksel-heading--small">
                             {t("applying-for-a-job-title")}
                         </LinkPanel.Title>
                     </LinkPanel>
                     <LinkPanel
-                        className="arb-link-panel-secondary"
+                        className="site-link-panel-secondary"
                         href={`/${selectedLanguage}/work-in-norway/starting-a-new-job`}
                     >
-                        <LinkPanel.Title className="navds-heading--small">
+                        <LinkPanel.Title className="aksel-heading--small">
                             {t("starting-a-new-job-title")}
                         </LinkPanel.Title>
                     </LinkPanel>
                     <LinkPanel
-                        className="arb-link-panel-secondary"
+                        className="site-link-panel-secondary"
                         href={`/${selectedLanguage}/work-in-norway/unemployed`}
                     >
-                        <LinkPanel.Title className="navds-heading--small">{t("unemployed-title")}</LinkPanel.Title>
+                        <LinkPanel.Title className="aksel-heading--small">{t("unemployed-title")}</LinkPanel.Title>
                     </LinkPanel>
                 </div>
 

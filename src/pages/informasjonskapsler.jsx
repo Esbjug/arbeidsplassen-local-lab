@@ -2,7 +2,7 @@ import React from "react";
 import { getMetadataTitle } from "@/src/modules/layout";
 import Head from "next/head";
 import Layout from "@/src/common/components/layout/Layout";
-import { CookieBannerUtils } from "@navikt/arbeidsplassen-react";
+import { getConsentValues, getUserActionTakenValue } from "@/src/common/consent.mjs";
 import PropTypes from "prop-types";
 import Informasjonskapsler from "../modules/informasjonskapsler/Informasjonskapsler";
 
@@ -11,8 +11,8 @@ export const metadata = {
 };
 
 export async function getServerSideProps({ req }) {
-    const consentValues = CookieBannerUtils.getConsentValues(req.headers?.cookie);
-    const userActionTaken = CookieBannerUtils.getUserActionTakenValue(req.headers?.cookie);
+    const consentValues = getConsentValues(req.headers.cookie);
+    const userActionTaken = getUserActionTakenValue(req.headers.cookie);
 
     return {
         props: { consentValues, userActionTaken },
